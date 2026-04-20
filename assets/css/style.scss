@@ -1,0 +1,23 @@
+---
+---
+@import "{{ site.theme }}";
+
+/* Dark Mode styles */
+body {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+h1, h2, h3, h4, h5, h6, a {
+  color: #ffffff;
+}
+
+/* Optional: Make links a lighter color */
+a {
+  color: #4da6ff;
+}
+
+/* Make all text in the main content (including the README text) orange */
+.markdown-body {
+  color: orange;
+}
